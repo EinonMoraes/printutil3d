@@ -1,0 +1,8 @@
+[
+  {"id":"mini-jesus-sentado","nome":"Mini Jesus sentado","categoria":"Religiosos","preco":1490,"disponivel":true,"descricao":"Uma pequena peça de fé para presentear, colecionar ou decorar. Produzida em PLA.","medidas":"2,3 × 5,0 cm (L × A)"},
+  {"id":"boneco-de-neve","nome":"Boneco de neve","categoria":"Colecionáveis","preco":1450,"disponivel":true,"descricao":"Bonequinho com textura que lembra crochê, para compor a decoração de Natal."},
+  {"id":"descanso-de-copos","nome":"Descanso de copos","categoria":"Utilidades","preco":2500,"disponivel":true,"descricao":"Descanso de copos em impressão 3D para proteger e decorar a mesa."},
+  {"id":"globo-led","nome":"Globo de Natal com LED","categoria":"Iluminação","preco":null,"disponivel":true,"descricao":"Luminária decorativa de Natal com vela LED inclusa."},
+  {"id":"bandeja-ele-vive","nome":"Ele Vive em bandeja","categoria":"Decoração","preco":null,"disponivel":true,"descricao":"Peça decorativa em impressão 3D com a mensagem Ele Vive."},
+  {"id":"kit-carimbos","nome":"Kit de carimbos","categoria":"Utilidades","preco":null,"disponivel":true,"descricao":"Carimbos de 24 mm com letras de A a Z e números de 0 a 9, para usar com tinta."}
+]
