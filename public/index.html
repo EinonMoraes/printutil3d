@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Peças em impressão 3D para decorar, organizar e presentear.">
+  <title>PrintUtil3D | Impressão 3D</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script type="module" src="/loja.js"></script>
+</head>
+<body>
+  <a class="atalho" href="#principal">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="largura topo-conteudo">
+      <a class="marca" href="#inicio" aria-label="PrintUtil3D, início">PRINT<span>UTIL</span>3D</a>
+      <nav aria-label="Navegação principal">
+        <a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#personalizados">Personalizados</a><a href="#empresas">Para empresas</a>
+      </nav>
+      <button class="sacola" id="abrir-carrinho" type="button">Carrinho <span id="contador">0</span></button>
+    </div>
+  </header>
+
+  <main id="principal" class="largura">
+    <section id="inicio" class="hero" aria-labelledby="titulo">
+      <div class="hero-texto">
+        <h1 id="titulo">Criatividade<br>que ganha forma.</h1>
+        <p>Peças em impressão 3D que unem design, funcionalidade e personalidade para o seu dia a dia.</p>
+        <a class="botao" href="#produtos">Explorar produtos</a>
+      </div>
+      <img src="/fotos/globo-led.jpg" width="420" height="420" alt="Globo iluminado com um trem em miniatura, sobre uma mesa decorada para o Natal" fetchpriority="high">
+    </section>
+
+    <section id="produtos" class="secao" aria-labelledby="titulo-produtos">
+      <div class="cabecalho-secao">
+        <div><h2 id="titulo-produtos">Destaques da PrintUtil3D</h2><p>Encontre sua próxima peça.</p></div>
+        <label>Buscar produtos<input id="busca" type="search" placeholder="Ex.: Mini Jesus"></label>
+      </div>
+      <div class="categorias" id="categorias" role="group" aria-label="Categorias de produtos"></div>
+      <p id="estado" role="status"></p>
+      <div class="grade" id="produtos-lista"></div>
+    </section>
+
+    <div class="servicos">
+      <section id="personalizados"><h2>Personalizados do seu jeito.</h2><p>Transformamos sua ideia em uma peça em impressão 3D. Para pedir um orçamento, prepare uma descrição, a quantidade e, se tiver, as medidas e cores.</p></section>
+      <section id="empresas"><h2>Soluções 3D para empresas</h2><p>Brindes personalizados, displays para seu comércio e peças sob medida com a identidade da sua marca.</p></section>
+    </div>
+  </main>
+
+  <footer><div class="largura rodape"><a class="marca" href="#inicio">PRINT<span>UTIL</span>3D</a><p>Impressão 3D com design, qualidade e personalização.</p></div></footer>
+  <dialog id="carrinho" aria-labelledby="titulo-carrinho">
+    <div class="dialogo-cabecalho"><h2 id="titulo-carrinho">Seu carrinho</h2><button type="button" data-fechar="carrinho">Fechar</button></div>
+    <div id="carrinho-itens"></div>
+    <p id="subtotal" class="subtotal"></p>
+    <p>Prévia da loja. A finalização de pedidos estará disponível após a integração de frete e pagamento.</p>
+  </dialog>
+  <dialog id="detalhe" aria-labelledby="titulo-detalhe">
+    <div class="dialogo-cabecalho"><h2 id="titulo-detalhe"></h2><button type="button" data-fechar="detalhe">Fechar</button></div>
+    <div id="detalhe-conteudo"></div>
+  </dialog>
+  <span id="aviso" class="leitor" role="status"></span>
+</body>
+</html>
